@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Horus Password",
+    "slug": "horus-password",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.horuspassword.app",
+      "versionCode": 1,
+      "supportsRTL": true,
+      "adaptiveIcon": {
+        "backgroundColor": "#0B1020",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "استخدم المصادقة الحيوية لفتح خزنة Horus Password."
+        }
+      ]
+    ]
+  }
+}
